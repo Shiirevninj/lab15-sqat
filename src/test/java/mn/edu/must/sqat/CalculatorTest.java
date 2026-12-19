@@ -92,4 +92,9 @@ class CalculatorTest {
     void percentOfZeroDenominator() {
         assertEquals(0.0, calc.percentOf(10, 0), 0.001);
     }
+    @Test
+    @DisplayName("percentOf: сөрөг тооны хувь")
+    void percentOfNegative() {
+        assertEquals(-25.0, calc.percentOf(-25, 100), 0.001);
+    }
 }
