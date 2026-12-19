@@ -6,3 +6,6 @@ target/
 .DS_Store
 *.docx
 starter.zip
+
+# Editor swap files
+*.swp

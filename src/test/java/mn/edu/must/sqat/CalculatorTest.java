@@ -70,4 +70,9 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class,
                 () -> calc.divide(10, 0));
     }
+    @Test
+    @DisplayName("divide: тэгийг өөр тоонд хуваах")
+    void divideZeroNumerator() {
+        assertEquals(0, calc.divide(0, 5));
+    }
 }
