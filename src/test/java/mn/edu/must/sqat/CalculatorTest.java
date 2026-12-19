@@ -75,4 +75,21 @@ class CalculatorTest {
     void divideZeroNumerator() {
         assertEquals(0, calc.divide(0, 5));
     }
+    @Test
+    @DisplayName("percentOf: энгийн хувь тооцоолох")
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(25, 100), 0.001);
+    }
+
+    @Test
+    @DisplayName("percentOf: бутархай хувь тооцоолох")
+    void percentOfFraction() {
+        assertEquals(12.5, calc.percentOf(1, 8), 0.001);
+    }
+
+    @Test
+    @DisplayName("percentOf: хуваагч тэг байх")
+    void percentOfZeroDenominator() {
+        assertEquals(0.0, calc.percentOf(10, 0), 0.001);
+    }
 }
